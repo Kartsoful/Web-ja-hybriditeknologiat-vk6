@@ -1,4 +1,4 @@
-import { StyleSheet, View, Text, Button } from "react-native";
+import { StyleSheet, View, Text } from "react-native";
 import { CameraView } from "expo-camera";
 import { useState } from "react";
 
@@ -43,7 +43,7 @@ const styles = StyleSheet.create({
     width: "100%",
   },
   scannerContainer: {
-    width: "88%",
+    width: "80%",
     position: "absolute",
     bottom: 68,
     alignSelf: "center",
